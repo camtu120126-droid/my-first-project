@@ -15,7 +15,7 @@ jobs:
     steps:
      - name: Say hello
        if: success()
-       run: echo "Hello! My first GitHub Actions workflow is running."
+       run: exit 1
      - name: Show error message
        if: failure()
        run: echo "Something went wrong!"
