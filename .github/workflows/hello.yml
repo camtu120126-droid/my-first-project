@@ -13,5 +13,9 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Say hello
-        run: echo "Hello! My first GitHub Actions workflow is running."
+     - name: Say hello
+       if: success()
+       run: exit 1
+     - name: Show error message
+       if: failure()
+       run: echo "Something went wrong!"
